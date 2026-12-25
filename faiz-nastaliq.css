@@ -1,0 +1,19 @@
+/* Faiz Lahori Nastaliq — Web Font Stylesheet */
+@font-face {
+  font-family: "Faiz-Nastaliq";
+  src:
+       url('https://cdn.jsdelivr.net/npm/faiz-nastaliq/fonts/FaizNastaliq2.woff2') format('woff2'),
+       url('https://cdn.jsdelivr.net/gh/Gaazi/Faiz-Nastaliq@main/fonts/FaizNastaliq2.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Recommended RTL starter classes */
+.urdu-text,
+.rtl-text {
+  font-family: "Faiz-Nastaliq", "Mehr", "Noto Nastaliq Urdu", "Amiri", serif;
+  direction: rtl;
+  unicode-bidi: isolate;
+  line-height: 2.2;
+}
